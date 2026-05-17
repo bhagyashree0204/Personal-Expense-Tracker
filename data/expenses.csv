@@ -1,0 +1,8 @@
+expense_date,category,amount,payment_method,description
+2026-05-01,Food,250,UPI,Lunch at cafe
+2026-05-02,Transport,120,Cash,Bus travel
+2026-05-03,Shopping,1500,Card,Clothes purchase
+2026-05-04,Bills,899,UPI,Mobile recharge
+2026-05-05,Education,700,UPI,Python course
+2026-05-06,Food,300,Cash,Dinner
+2026-05-07,Entertainment,450,Card,Movie ticket
