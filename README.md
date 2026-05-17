@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Personal Expense Tracker with Data Visualization
 
 ## 💸 Project Overview
@@ -308,3 +309,6 @@ The Personal Expense Tracker is a real-world finance analytics project that comb
 * Data Visualization
 
 It serves as a strong portfolio project for Python, Data Analytics, and FinTech-related roles.
+=======
+# expense-intelligence-dashboard
+>>>>>>> 3292ac7d7336d23fdc3a72744fefe5d7afeb7d24
